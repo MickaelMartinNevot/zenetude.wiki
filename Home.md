@@ -4,7 +4,7 @@ Technos envisagées
 Langages
 ---
 
-PHP, MySQL/MariaDB, HTML5, CSS3, JS, json
+PHP, MySQL/MariaDB ou MongoDB, HTML5, CSS3, JS, json
 
 Frameworks / bibliothèques
 ---
